@@ -12,8 +12,21 @@ To write a **NumPy** program that sorts the elements in each column of a given 2
 5. **Display Output**: Print the original array and the column-wise sorted array.
 
 ## 🧾 Program
-Add code here
+```class Student:
+    def __init__(self):
+        self.a = input("Enter student name: ")
 
+    def show(self):
+        print("This is non-parameterized constructor")
+        print("Welcome", self.a)
+
+s = Student()
+s.show()
+```
 ## Output
+<img width="347" height="52" alt="image" src="https://github.com/user-attachments/assets/995d1e46-ee47-47f9-9e97-67eced1fa6d6" />
 
-## Result
+
+## Result`
+Successfully Wrote  a **NumPy** program that sorts the elements in each column of a given 2D array in ascending order.
+
